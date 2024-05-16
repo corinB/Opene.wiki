@@ -4,7 +4,7 @@
 
 ## 코랩에서 yolov5를 사용해 ai 학습
 <div>
-   <img src="https://github.com/corinB/Opene/assets/113911863/0eea3100-97a8-4035-87d8-d9fbdd5e53d7" alt="Image 1" width="30%">
+   <img src="https://github.com/corinB/Opene/assets/113911863/0eea3100-97a8-4035-87d8-d9fbdd5e53d7" alt="Image 1" width="50%">
 <div>
 <div>
 <div>
