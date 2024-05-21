@@ -19,4 +19,6 @@
    <div>
 <center>
 
-## flask와 Sprinng 연결
+## 서비스 흐름
+<img src="https://documents.lucid.app/documents/f9c3436f-ff21-4e46-ba6c-aab6d33482d9/pages/0_0?a=13739&x=257&y=559&w=1365&h=881&store=1&accept=image%2F*&auth=LCA%204ff52959e9a6b0a51c768c0887d8304f33612a192b43446452651310f8f1a86f-ts%3D1716300116" alt="Image 1" width="70%">
+
